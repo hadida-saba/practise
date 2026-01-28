@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* For font */
+.playwrite-in-guides-regular {
+    font-family: "Playwrite IN Guides", cursive;
+    font-weight: 900;
+    font-style: normal;
+  }
+
+.nav{
+    text-align: center;
+    font-size: x-large;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+    background-color: burlywood;
+}
+  
+.baby{
+    background-image: radial-gradient(rgba(253, 4, 4, 0.226),transparent) ,url(baby-pic.png);
+    width: 580px;
+    height: 390px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+}
+
+.let{
+    color: rgb(52, 50, 50);
+    font-size: xx-large;
+    text-align: right;
+    padding-top: 260px;
+}
+
+.foot{
+    background-color: chartreuse;
+    height: 70px;
+    padding-top: 8px;
+    font-size: xx-large;
+    text-align: center;
+    margin-top: 25px;
+}
